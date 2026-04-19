@@ -1,0 +1,39 @@
+{
+  "name": "Your Name",
+  "location": "City, State",
+  "email": "email@example.com",
+  "phone": "555-555-5555",
+  "education": [
+    {
+      "school": "University Name",
+      "degree": "Degree Name",
+      "major": "Major",
+      "gpa": "3.50",
+      "honors": []
+    }
+  ],
+  "experience": [
+    {
+      "role": "Example Role",
+      "organization": "Example Organization",
+      "category": "experience",
+      "skills": ["analysis", "documentation", "customer service", "excel"],
+      "bullets": [
+        "Prepared and documented structured information to support team decision-making.",
+        "Communicated with internal and external stakeholders to resolve questions and complete tasks."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Example Project",
+      "organization": "Project",
+      "category": "project",
+      "skills": ["research", "data", "reporting", "python", "sql"],
+      "bullets": [
+        "Analyzed a dataset to identify trends and summarize findings.",
+        "Presented recommendations in a clear report for a nontechnical audience."
+      ]
+    }
+  ]
+}
